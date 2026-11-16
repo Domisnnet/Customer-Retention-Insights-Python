@@ -8,7 +8,7 @@
     "setup": "pip install -r requirements.txt",
     "clean": "rm -rf .ipynb_checkpoints __pycache__"
   },
-  "repository": { "type": "git", "url": "git+https://github.com/Domisnnet/BI-Python.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Domisnnet/Customer-Retention-Insights-Python.git" },
   "keywords": [
     "business-intelligence",
     "data-science",
