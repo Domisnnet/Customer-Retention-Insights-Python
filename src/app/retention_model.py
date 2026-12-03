@@ -1,11 +1,11 @@
 from pathlib import Path
 import pandas as pd
 
-CSV_PATH = Path(__file__).resolve().parent / "data" / "cancelamentos_sample.csv"
+BASE = Path(__file__).resolve().parent.parent
+CSV_PATH = BASE / "data" / "cancelamentos_sample.csv"
 
-COLUNAS = ["idade", "sexo", "tempo_como_cliente", "frequencia_uso",
-  "ligacoes_callcenter", "dias_atraso", "assinatura",
-  "duracao_contrato", "total_gasto", "meses_ultima_interacao", "cancelou"
+COLUNAS = [
+  "idade", "sexo", "tempo_como_cliente", "frequencia_uso", "ligacoes_callcenter", "dias_atraso", "assinatura", "duracao_contrato", "total_gasto", "meses_ultima_interacao", "cancelou"
 ]
 
 def _normalizar_cancelou(s):
