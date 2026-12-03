@@ -9,7 +9,7 @@
     "clean": "rm -rf .ipynb_checkpoints __pycache__"
   },
   "repository": { 
-    "type": "git", "url": "git+https://github.com/Domisnnet/Credit-Oracle-AI-Python.git" 
+    "type": "git", "url": "git+https://github.com/Domisnnet/Customer-Retention-Insights-Python.git" 
   },
   "keywords": [
     "business-intelligence",

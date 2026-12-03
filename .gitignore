@@ -1,6 +1,7 @@
-.ipynb_checkpoints
-__pycache__
+.ipynb_checkpoints/
+__pycache__/
 *.pyc
 .env
+.venv/
 venv/
-data/raw/*.csv 
+.DS_Store
