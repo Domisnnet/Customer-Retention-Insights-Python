@@ -24,8 +24,9 @@
 | :---: | :---: | :---: |
 | [![1. Sobre](https://img.shields.io/badge/1%20-%20Sobre-4CAF50)](#sobre-o-projeto) | [![5. Destaques](https://img.shields.io/badge/5%20-%20Destaques-607D8B)](#destaques-tecnicos) | [![9. Código](https://img.shields.io/badge/9%20-%20Código-795548)](#codigo-fonte) |
 | [![2. Techs](https://img.shields.io/badge/2%20-%20Techs-2196F3)](#tecnologias-utilizadas) | [![6. Estrutura](https://img.shields.io/badge/6%20-%20Estrutura-009688)](#estrutura-do-projeto) | [![10. Créditos](https://img.shields.io/badge/10%20-%20Créditos-607D8B)](#créditos) |
-| [![3. Rodar](https://img.shields.io/badge/3%20-%20Rodar-FF9800)](#como-rodar-localmente) | [![7. Contribuir](https://img.shields.io/badge/7%20-%20Contribuir-3F51B5)](#como-contribuir) | [![11. Licença](https://img.shields.io/badge/11%20-%20Licença-E91E63)](#licenca) |
+| [![3. Rodar](https://img.shields.io/badge/3%20-%20Rodar-FF9800)](#como-acessar) | [![7. Contribuir](https://img.shields.io/badge/7%20-%20Contribuir-3F51B5)](#como-contribuir) | [![11. Licença](https://img.shields.io/badge/11%20-%20Licença-E91E63)](#licenca) |
 | [![4. Insights](https://img.shields.io/badge/4%20-%20Insights-9C27B0)](#insights-principais) | [![8. FAQ](https://img.shields.io/badge/8%20-%20FAQ-FFC107)](#faq) | [![12. Perfil](https://img.shields.io/badge/12%20-%20Perfil-212121)](#perfil-do-github) |
+
 
 ---
 
@@ -41,30 +42,17 @@
 
 ---
 
-<h2 id="como-rodar-localmente">3. 🚀 Como Rodar Localmente ❓</h2>
+<h2 id="como-acessar">3. 🚀 Como Acessar ❓</h2>
 
-Deseja reproduzir a análise no seu ambiente? Siga os comandos:
+Clique no botão abaixo para abrir o Dashboard:
 
-<h4>1. Clone o repositório:</h4>
-
-```bash
-git clone https://github.com/Domisnnet/Customer-Retention-Insights-Python.git
-cd Customer-Retention-Insights-Python
-```
+<div align="left">
+  <a href="https://customer-retention-insights-python.onrender.com" target="_blank">
+    <img src="src/assets/images/botão.webp" height="70" alt="Botão Acessar" />
+  </a>
+</div>
 
 ---
-
-<h4>2. Instale as dependências:</h4>
-
-```bash
-pip install -r requirements.txt
-```
-
-<h4>3. Inicie o Jupyter Notebook:</h4>
-
-```bash
-jupyter notebook notebooks/inicial.ipynb
-```
 
 <h2 id="insights-principais">4. 💡 Insights Principais</h2>
 
