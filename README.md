@@ -8,11 +8,7 @@
 ![Status do Deploy](https://img.shields.io/badge/Status-Online-brightgreen?style=flat&logo=firebase&logoColor=white)
 ![Tecnologias](https://img.shields.io/badge/Tech-Pandas%20%7C%20Matplotlib%20%7C%20Jupyter-blue)
 [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Domisnnet/Customer-Retention-Insights-Python/blob/main/LICENSE)
-
-<p align="center">
-  <strong>Análise Visual de Churn:</strong><br>
-  <img src="src/assets/images/customer.png" alt="Dashboard Animado" width="100%" />
-</p>
+![Imagem Dashboard](src/assets/images/customer.png)
 
 > Bem-vindo ao **Customer-Retention-Insights-Python**! Um laboratório de Business Intelligence focado em transformar dados brutos de cancelamentos em narrativas visuais claras. Aqui, exploramos padrões de churn através de uma abordagem analítica rigorosa e visualizações de alto impacto.
 
