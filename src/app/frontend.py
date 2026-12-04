@@ -35,7 +35,7 @@ PLOTLY_THEME = dict(
   paper_bgcolor="rgba(0,0,0,0)",
   plot_bgcolor="rgba(0,0,0,0)",
   font=dict(family="Inter, system-ui, sans-serif", color="#c9d1d9", size=12),
-  margin=dict(l=20, r=20, t=60, b=20), # Margem superior aumentada para o Gauge não cortar
+  margin=dict(l=20, r=20, t=60, b=20),
   hoverlabel=dict(bgcolor="#161b22", bordercolor="#00A8FF", font_color="#fff")
 )
 
@@ -303,10 +303,27 @@ def render_css():
         from { opacity: 0; transform: translateY(6px); }
         to   { opacity: 1; transform: translateY(0); }
       }
+      /* Tablets e Telas Médias */
+      @media (max-width: 768px) {
+        .custom-header {  flex-direction: column;  height: auto;  padding: 16px;  gap: 12px; }
+        .custom-header-left {  gap: 12px;  justify-content: center;  width: 100%; }
+        .custom-header-right { margin-top: 0;  justify-content: center;  width: 100%; padding-right: 0; }
+        .custom-footer { height: auto; padding: 16px; justify-content: center; }
+        .custom-footer-left { flex-direction: column; text-align: center; gap: 8px; }
+      }
+      /* Celulares (menos de 480px) */
+      @media (max-width: 480px) {
+        .custom-header-title, 
+        .custom-footer-title {  font-size: 12px; }
+        .custom-header-sub, 
+        .custom-footer-sub {  font-size: 10px; }
+        .pill { display: none; }
+        .epic-logo, .footer-epic-logo { width: 44px; height: 44px; }
+        .epic-logo::before, .footer-epic-logo::before { font-size: 24px; }
+      }
     </style>"""
   )
   
-
 def render_main_card_color(segmento):
   cor = SEGMENT_COLOR.get(segmento, SEGMENT_COLOR["Todos"])
   st.html(f"""
@@ -323,7 +340,7 @@ def render_header():
         <div class="epic-logo"></div>
         <div>
           <div class="custom-header-title">Customer Retention Insights</div>
-          <div class="custom-header-sub">Command Center • Churn Analytics</div>
+          <div class="custom-header-sub">Command Center</div>
         </div>
       </div>
       <div class="custom-header-right">
