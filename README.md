@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>Análise Visual de Churn:</strong><br>
-  <img src="/assets/images/dashboard-preview.png" alt="Dashboard Animado" width="100%" />
+  <img src="src/assets/images/customer.png" alt="Dashboard Animado" width="100%" />
 </p>
 
 > Bem-vindo ao **Customer-Retention-Insights-Python**! Um laboratório de Business Intelligence focado em transformar dados brutos de cancelamentos em narrativas visuais claras. Aqui, exploramos padrões de churn através de uma abordagem analítica rigorosa e visualizações de alto impacto.
@@ -165,9 +165,7 @@ Este projeto está licenciado sob a &nbsp;[![Licença MIT](https://img.shields.i
 <h2 id="perfil-do-github">12. 👨‍💻 Perfil do GitHub</h2>
 
 <a href="https://github.com/Domisnnet"> 
-  <img src=
-    "assets/images/DomisDev.png" width="90" style="border-radius: 50%" alt="Acessar perfil GitHub"
-  > 
+  <img src="src/assets/images/DomisDev.png" width="90" alt="Acessar perfil GitHub"> 
 </a>
 
 &nbsp;
