@@ -8,7 +8,7 @@ import streamlit as st
 from retention_model import load_data, simular_retencao
 
 # ============================================================
-# 1. CONSTANTES - Dark Theme
+# CONSTANTES - Dark Theme
 # ============================================================
 C = {
   "bg": "#0d1117",
@@ -47,7 +47,7 @@ st.set_page_config(
 )
 
 # ============================================================
-# 2. CSS E ESTILIZAÇÃO
+# CSS E ESTILIZAÇÃO
 # ============================================================
 def render_css():
   st.html("""
@@ -331,7 +331,7 @@ def render_main_card_color(segmento):
   )
 
 # ============================================================
-# 3. COMPONENTES VISUAIS
+# COMPONENTES VISUAIS
 # ============================================================
 def render_header():
   st.html(f"""
@@ -375,7 +375,7 @@ def render_footer():
   )
 
 # ============================================================
-# 4. HELPERS E GRÁFICOS
+# HELPERS E GRÁFICOS
 # ============================================================
 def load_table():
   try: return load_data()
@@ -467,7 +467,7 @@ def gerar_insight(df_view, kpi, titulo_kpi, segmento):
   )
 
 # ============================================================
-# 5. UI - KPIs E FILTROS
+# UI - KPIs E FILTROS
 # ============================================================
 def render_kpi_cards(tabela, churn):
   total = len(tabela)
@@ -505,7 +505,7 @@ def render_filtros():
   return kpi_label, segmento, atualizar
 
 # ============================================================
-# 6. ABAS
+# ABAS
 # ============================================================
 def render_command_center(tabela, churn_global):
   st.markdown("""
@@ -568,7 +568,7 @@ def render_simulation(tabela):
     st.success(f"✅ RESULTADO: Nova Taxa de Churn: {resultado['churn_depois']:.2%} | Redução Relativa: {resultado['reducao']:.1f}% | Base final: {resultado['depois_total']} clientes")
 
 # ============================================================
-# 7. FLUXO PRINCIPAL
+# FLUXO PRINCIPAL
 # ============================================================
 render_css()
 render_header()
